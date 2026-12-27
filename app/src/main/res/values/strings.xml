@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Bharat Atlas</string>
+    <string name="app_tagline">History &amp; Geography of India</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_timeline">Timeline</string>
+    <string name="nav_atlas">Atlas</string>
+    <string name="nav_quiz">Quiz</string>
+    <string name="nav_saved">Saved</string>
+    <string name="cd_search">Search history and geography</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_bookmark">Toggle bookmark</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_hero_banner">Golden hour illustration of India heritage and Himalayas</string>
+    <string name="cd_india_map">Interactive map of India regions</string>
+    <string name="cd_theme_toggle">Toggle display theme</string>
+    <string name="cd_filter">Filter entries</string>
+    <string name="cd_compare">Compare states</string>
+    <string name="cd_quiz_streak">Quiz streak</string>
+    <string name="cd_fact_shuffle">Next fact</string>
+</resources>

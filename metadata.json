@@ -1,0 +1,6 @@
+{
+  "name": "Bharat Atlas",
+  "description": "An interactive atlas and encyclopedia exploring the history, dynasties, states, rivers, mountains, monuments, and geography of India with timelines, map explorer, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
